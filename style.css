@@ -1,0 +1,223 @@
+/* =========================
+   ГЛОБАЛНИ ФИКСОВЕ (ВАЖНО)
+   ========================= */
+html, body {
+    min-height: 100%;
+    background-color: #ffffff;
+    overscroll-behavior: none;
+}
+
+/* Основен стил за сайта - зелена гама */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #2c3e50;
+    overflow-x: hidden;
+}
+
+/* Header и навигация */
+header {
+    position: relative;
+    width: 100%;
+    height: 400px; 
+    overflow: hidden;
+    background-color: #2e4d2e; /* ЛЕКО ЗЕЛЕН ФОН ЗА ЦЕЛИЯ ХЕДЪР */
+}
+
+#headerPicture, #headerPictureFont {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+#slider {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+#slider figure {
+    position: relative;
+    width: 500%;
+    margin: 0;
+    left: 0;
+    animation: 20s slider infinite;
+}
+
+#slider figure img {
+    width: 20%;
+    height: 400px;
+    float: left;
+    /* ПОКАЗВА ЦЯЛАТА СНИМКА БЕЗ РЯЗАНЕ */
+    object-fit: contain; 
+    /* ТЪМНОЗЕЛЕН ФОН ЗА САМАТА СНИМКА, АКО Е ПО-ТЯСНА */
+    background-color: #2e8b57; 
+}
+
+@keyframes slider {
+    0% { left: 0; }
+    20% { left: 0; }
+    25% { left: -100%; }
+    45% { left: -100%; }
+    50% { left: -200%; }
+    70% { left: -200%; }
+    75% { left: -300%; }
+    95% { left: -300%; }
+    100% { left: -400%; }
+}
+
+/* Навигация */
+.navContainer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #228b22;
+    z-index: 1000;
+}
+
+.sticky {
+    position: fixed;
+    top: 0;
+    height: 60px;
+}
+
+body.has-sticky-nav main {
+    padding-top: 100px;
+}
+
+#navBar {
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 0;
+}
+
+#navButton {
+    padding: 12px 25px;
+    margin: 0 5px;
+    background-color: #2e8b57;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    min-width: 150px;
+}
+
+#navButton:hover {
+    background-color: #228b22;
+    transform: translateY(-2px);
+}
+
+#navButton a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    font-size: 16px;
+}
+
+.onPageButton {
+    background-color: #006400 !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Основно съдържание */
+main {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 100, 0, 0.1);
+}
+
+/* МАЛКИ СНИМКИ В INDEX */
+main img {
+    width: 100%;
+    max-width: 500px; 
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* СНИМКИ В ТАБЛИЦИ */
+table img {
+    max-width: 250px; 
+    height: auto;
+    border-radius: 5px;
+    margin: 0; /* Махаме автоматичното центриране за таблици */
+}
+
+h1 {
+    color: #2e8b57;
+    margin-bottom: 20px;
+    font-size: 32px;
+    border-bottom: 3px solid #98fb98;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #3cb371;
+    margin: 20px 0 15px 0;
+    font-size: 24px;
+}
+
+/* Таблици */
+table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: separate;
+    border-spacing: 15px;
+}
+
+/* Специални секции */
+.park-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 30px 0;
+    padding: 20px;
+    background-color: #f0fff0;
+    border-radius: 10px;
+    border-left: 5px solid #2e8b57;
+}
+
+.map-container img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2e8b57;
+    color: white;
+    margin-top: 50px;
+}
+
+/* Адаптивност */
+@media (max-width: 768px) {
+    header { height: 250px; }
+    #slider figure img { height: 250px; }
+    
+    #navBar { flex-direction: column; align-items: center; }
+    #navButton { width: 90%; margin: 5px 0; }
+    
+    main img {
+        max-width: 100%;
+    }
+}

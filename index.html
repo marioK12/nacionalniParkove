@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="Национални паркове на България">
+        <meta name="keywords" content="Национални паркове, природа, България, Пирин, Рила, Централен Балкан">
+        <meta name="author" content="Вашето име">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link type="text/css" rel="stylesheet" href="style.css">
+        <link type="text/css" rel="stylesheet" href="nachalo.css">
+        <title>Национални паркове на България</title>
+    </head>
+    <body>
+        <header>
+            <!-- САМО ЕДИН СЛАЙДЪР -->
+            <div id="headerPicture">
+                <div id="slider">
+                    <figure>
+                        <img src="nacionalenParkPirin.jpg" height="300" alt="Национален парк Пирин">
+                        <img src="rila1.jpg" alt="Национален парк Рила">
+                        <img src="balkan1.png" height="300" alt="Национален парк Централен Балкан">
+                        <img src="pirin1.jpg" height="300" alt="Българска природа">
+                        <img src="nature2.jpg" height="300" alt="Природни красоти">
+                    </figure>
+                </div>
+            </div>
+            
+            <!-- ПРЕМАХНАТ headerPictureFont -->
+            
+            <div id="navContainer" class="navContainer">
+                <div id="navBar">
+                    <div id="navButton" onclick="location.href='index.html'" class="onPageButton">
+                        <a href="index.html">Начало</a>
+                    </div>
+                    <div id="navButton" onclick="location.href='pirin.html'">
+                        <a href="pirin.html">Пирин</a>
+                    </div>
+                    <div id="navButton" onclick="location.href='rila.html'">
+                        <a href="rila.html">Рила</a>
+                    </div>
+                    <div id="navButton" onclick="location.href='balkan.html'">
+                        <a href="balkan.html">Централен Балкан</a>
+                    </div>
+                    <!--<div id="navButton" onclick="location.href='author.html'">
+                        <a href="author.html">За автора</a>
+                    </div>-->
+                </div>
+            </div>
+        </header>
+        
+        <main id="mainPaddingAdd">
+            <h1>Национални паркове на България</h1>
+            <br>
+            <p>България е страна с изключително богато природно наследство. Националните паркове представляват 
+                защитени територии с голямо значение за опазване на биоразнообразието, типичните ландшафти и 
+                културно-историческото наследство. В България има три национални парка: Пирин, Рила и Централен Балкан, 
+                които заемат общо около 2% от територията на страната.
+            </p>
+            <br><br>
+            
+            <div class="image-gallery">
+                <div class="gallery-item">
+                    <p>Национален парк <b>"Пирин"</b></p>
+                    <img src="pirin1.jpg" alt="Изглед от Пирин">
+                </div>
+                <div class="gallery-item">
+                    <p>Национален парк <b>"Рила"</b></p>
+                    <img src="rila5.jpg" alt="Рилски езера">
+                </div>
+                <div class="gallery-item">
+                    <p>Национален парк <b>"Централен Балкан"</b></p>
+                    <img src="balkan4.jpg" alt="Централен Балкан">
+                </div>
+                <div class="gallery-item">
+                    <p>Разположение на парковете</p>
+                    <img src="bulgaria_map.jpg" alt="Карта на България">
+                </div>
+            </div>
+            
+            <br><br><br>
+            <h1>Значение на националните паркове</h1>
+            <br>
+            <p>Националните паркове имат изключително значение за опазване на уникалните екосистеми, редките и 
+                защитени растителни и животински видове. Те са дом на множество ендемити, които не се срещат никъде 
+                другаде в света. Освен екологичната им стойност, парковете имат и голямо научно, образователно и 
+                туристическо значение. Те предоставят възможности за екотуризъм, алпинизъм, наблюдение на птици и 
+                дива природа.
+            </p>
+            
+            <br><br>
+            <div class="park-highlight">
+                <h2>Трите национални парка</h2>
+                <div class="park-list">
+                    <div class="park-item">
+                        <h3>Пирин</h3>
+                        <p>Обявен за национален парк през 1962 г.<br>
+                           Площ: 403,32 km²<br>
+                           Върхове: Вихрен (2914 m)</p>
+                    </div>
+                    <div class="park-item">
+                        <h3>Рила</h3>
+                        <p>Най-големият национален парк<br>
+                           Площ: 810,46 km²<br>
+                           Върхове: Мусала (2925 m)</p>
+                    </div>
+                    <div class="park-item">
+                        <h3>Централен Балкан</h3>
+                        <p>Обявен за национален парк през 1991 г.<br>
+                           Площ: 716,69 km²<br>
+                           Върхове: Ботев (2376 m)</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <script>
+
+            window.onscroll = function() {myFunction()};
+            
+            var navContainer = document.getElementById("navContainer");
+            var sticky = navContainer.offsetTop;
+            var mainPaddingAdd = document.getElementById("mainPaddingAdd");
+            
+            function myFunction() {
+              if (window.pageYOffset >= sticky) {
+                navContainer.classList.add("sticky");
+                mainPaddingAdd.classList.add("mainPaddingAdd");
+              } else {
+                navContainer.classList.remove("sticky");
+                mainPaddingAdd.classList.remove("mainPaddingAdd");
+              }
+            }
+
+        </script>
+        
+        <footer>
+            <strong>Национални паркове на България</strong> <br>
+            <strong> &copy; Всички права запазени, 2026</strong>
+        </footer>                              
+    </body>
+</html>

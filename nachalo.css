@@ -1,0 +1,107 @@
+/* Специфични стилове за началната страница */
+
+/* Хедър със специални ефекти */
+#headerPicture {
+    background: linear-gradient(rgba(46, 139, 87, 0.3), rgba(46, 139, 87, 0.1));
+}
+
+/* Стилове за главния контент */
+main h1:first-child {
+    text-align: center;
+    color: #2e8b57;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* Стилизиране на параграфите */
+main p {
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+/* Подобрения за таблицата с изображения */
+table {
+    margin: 40px auto;
+}
+
+table tr {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+table td {
+    flex: 1;
+    min-width: 200px;
+    max-width: 300px;
+    margin: 10px;
+}
+
+table img {
+    border-radius: 10px;
+    border: 3px solid #98fb98;
+    transition: all 0.3s ease;
+}
+
+table img:hover {
+    border-color: #2e8b57;
+    box-shadow: 0 5px 15px rgba(0, 100, 0, 0.3);
+}
+
+/* Стилове за секцията с парковете */
+.park-highlight {
+    background: linear-gradient(135deg, #e8f5e8 0%, #d0f0d0 100%);
+    border-radius: 15px;
+    padding: 40px;
+    margin: 50px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.park-highlight::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #2e8b57, #3cb371, #98fb98);
+}
+
+.park-item {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.park-item h3 {
+    color: #2e8b57;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.park-item p {
+    color: #555;
+    font-size: 15px;
+}
+
+.park-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Адаптивни стилове */
+@media (max-width: 768px) {
+    .park-item {
+        width: 100%;
+        margin: 10px 0;
+    }
+    
+    main h1:first-child {
+        font-size: 28px;
+    }
+}

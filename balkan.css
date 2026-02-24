@@ -1,0 +1,256 @@
+/* =========================
+   ГЛОБАЛНИ ФИКСОВЕ (ВАЖНО)
+   ========================= */
+html, body {
+    min-height: 100%;
+    background-color: #ffffff;
+    overscroll-behavior: none;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #2c3e50;
+    overflow-x: hidden;
+}
+
+/* Header и навигация */
+header {
+    position: relative;
+    width: 100%;
+    height: 400px; 
+    overflow: hidden;
+    background-color: #2e4d2e; /* Зелен фон зад снимките */
+}
+
+/* Твоят специфичен градиент за Балкан */
+#headerPicture {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(34, 139, 34, 0.3), rgba(144, 238, 144, 0.1));
+    z-index: 2;
+    pointer-events: none;
+}
+
+#slider {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+#slider figure {
+    position: relative;
+    width: 500%;
+    margin: 0;
+    left: 0;
+    animation: 20s slider infinite;
+}
+
+#slider figure img {
+    width: 20%;
+    height: 400px;
+    float: left;
+    /* ФИКС: Цялата снимка се вижда */
+    object-fit: contain; 
+    background-color: #2e8b57; 
+}
+
+@keyframes slider {
+    0% { left: 0; }
+    20% { left: 0; }
+    25% { left: -100%; }
+    45% { left: -100%; }
+    50% { left: -200%; }
+    70% { left: -200%; }
+    75% { left: -300%; }
+    95% { left: -300%; }
+    100% { left: -400%; }
+}
+
+/* Навигация */
+.navContainer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #228b22;
+    z-index: 1000;
+}
+
+#navBar {
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 0;
+}
+
+#navButton {
+    padding: 12px 25px;
+    margin: 0 5px;
+    background-color: #2e8b57;
+    border-radius: 5px;
+}
+
+#navButton a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Основно съдържание */
+main {
+    position: relative;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 100, 0, 0.1);
+}
+
+/* ФИКС: Снимките в съдържанието да са по-малки */
+main img {
+    width: 100%;
+    max-width: 550px; 
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+/* Твоята информация за парка с балкански стил */
+.park-info {
+    display: flex;
+    gap: 25px;
+    background: linear-gradient(135deg, #f8fff8 0%, #e8f8e8 100%);
+    border-left: 8px solid #228b22;
+    box-shadow: 0 5px 15px rgba(34, 139, 34, 0.1);
+    padding: 20px;
+    margin: 20px 0;
+}
+
+
+.info-section h2 {
+    color: #006400;
+    border-bottom: 2px solid #32cd32;
+    padding-bottom: 10px;
+    font-size: 26px;
+}
+
+/* Твоите Секции със специфичен дизайн за Балкан */
+.section {
+    padding: 20px;
+    margin: 20px 0;
+    background: linear-gradient(to right, #f0fff0, #e8f8e8);
+    border: 2px solid #a0d8a0;
+    box-shadow: 0 4px 8px rgba(34, 139, 34, 0.1);
+    border-radius: 10px;
+}
+
+.section h2 {
+    color: #228b22;
+    background: linear-gradient(to right, #e8f8e8, #d8f0d8);
+    padding: 15px;
+    margin: -20px -20px 20px -20px;
+    border-radius: 8px 8px 0 0;
+    border-bottom: 2px solid #32cd32;
+}
+
+.section li {
+    list-style: none;
+    padding: 8px 0;
+    padding-left: 30px;
+    position: relative;
+    border-bottom: 1px dashed #a0d8a0;
+}
+
+.section li:before {
+    content: "🌿";
+    position: absolute;
+    left: 0;
+    color: #228b22;
+}
+
+/* Твоята Водопади секция */
+.waterfalls {
+    background: linear-gradient(135deg, #e0f7e0 0%, #d0f0d0 100%);
+    border-radius: 10px;
+    padding: 25px;
+    margin: 30px 0;
+    border: 2px solid #90ee90;
+    position: relative;
+    overflow: hidden;
+}
+
+.waterfalls::before {
+    content: '💧';
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 40px;
+    opacity: 0.2;
+}
+
+.waterfalls h2 {
+    color: #006400;
+}
+
+/* Твоите Защитени територии */
+.protected-areas {
+    background: linear-gradient(135deg, #f5fff5 0%, #e0f7e0 100%);
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 40px;
+    border-left: 5px solid #228b22;
+    border-right: 5px solid #228b22;
+}
+
+/* Твоята Галерия с балкански мотиви */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.gallery img {
+    width: 100%;
+    max-width: 300px;
+    height: 220px;
+    object-fit: cover; /* За да са подредени и еднакви */
+    border: 3px solid #228b22;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    margin: 10px;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    border-color: #006400;
+    box-shadow: 0 6px 12px rgba(34, 139, 34, 0.3);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #228b22;
+    color: white;
+    margin-top: 50px;
+}
+
+/* Адаптивност */
+@media (max-width: 768px) {
+    header { height: 250px; }
+    #slider figure img { height: 250px; }
+    .park-info { flex-direction: column; }
+    main img { max-width: 100%; }
+}
